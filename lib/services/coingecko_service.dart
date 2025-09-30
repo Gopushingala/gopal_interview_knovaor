@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 import '../models/coin_modal.dart';
 
+
 class CoinGeckoService {
   static const String _baseUrl = 'https://api.coingecko.com/api/v3';
 
